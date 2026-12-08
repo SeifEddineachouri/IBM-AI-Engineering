@@ -12,6 +12,10 @@ Jupyter notebooks and exercises grouped by topic. Numbered subfolders follow the
 | [RAG and AI agents](06-rag-and-ai-agents/) | LangChain, retrieval-augmented generation, document summarization, and a weather agent |
 | [Computer vision](07-computer-vision/) | Land-classification capstone, image classification, transfer learning, and image captioning |
 
+## Certificates
+
+[Browse course certificates](certificates/).
+
 ## Run a lab
 
 Open the notebook in Jupyter and follow its setup cells. Some labs use course-hosted datasets or services. The data preparation notebooks expect `tayou.csv`, and `CHA.py` expects `heart_failure_clinical_records_dataset.csv`. Supply each dataset from the notebook or script's working directory.
